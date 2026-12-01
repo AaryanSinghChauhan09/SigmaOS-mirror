@@ -3,22 +3,22 @@ name: ARM staging
 on:
   push:
     paths:
-      - bin/omarchy-mirror-stage-arm
-      - bin/omarchy-mirror-sync-arm
-      - bin/omarchy-mirror-upload-arm
-      - bin/omarchy-mirror-promote-arm
-      - bin/omarchy-mirror-copy-stage
-      - bin/omarchy-mirror-upload
+      - bin/sigmaos-mirror-stage-arm
+      - bin/sigmaos-mirror-sync-arm
+      - bin/sigmaos-mirror-upload-arm
+      - bin/sigmaos-mirror-promote-arm
+      - bin/sigmaos-mirror-copy-stage
+      - bin/sigmaos-mirror-upload
       - tests/**
       - .github/workflows/arm-staging.yml
   pull_request:
     paths:
-      - bin/omarchy-mirror-stage-arm
-      - bin/omarchy-mirror-sync-arm
-      - bin/omarchy-mirror-upload-arm
-      - bin/omarchy-mirror-promote-arm
-      - bin/omarchy-mirror-copy-stage
-      - bin/omarchy-mirror-upload
+      - bin/sigmaos-mirror-stage-arm
+      - bin/sigmaos-mirror-sync-arm
+      - bin/sigmaos-mirror-upload-arm
+      - bin/sigmaos-mirror-promote-arm
+      - bin/sigmaos-mirror-copy-stage
+      - bin/sigmaos-mirror-upload
       - tests/**
       - .github/workflows/arm-staging.yml
 

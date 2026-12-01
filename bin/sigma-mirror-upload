@@ -60,4 +60,4 @@ rclone sync "$STAGE" "$R2" $VERBOSE_RCLONE --fast-list --s3-no-head \
   --checkers=128 --transfers=16 \
   --exclude '**/*.db*' --exclude '**/*.files*' --exclude '/lastsync' --exclude '/lastupdate'
 
-echo "Finished uploading Omarchy mirror in ${SECONDS}s"
+echo "Finished uploading SigmaOS mirror in ${SECONDS}s"

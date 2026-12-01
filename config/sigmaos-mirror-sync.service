@@ -1,0 +1,9 @@
+[Unit]
+Description=SigmaOS Arch Mirror Sync
+
+[Service]
+Type=oneshot
+ExecStart=/root/sigmaos-mirror/bin/sigmaos-mirror-sync --upstream "arch.mirror.constant.com/archlinux/" --stage "/mnt/arch-mirror/" --r2 "sigmaos:sigmaos-mirror"
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7

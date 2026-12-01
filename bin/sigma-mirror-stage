@@ -34,4 +34,4 @@ rsync -rlptH $VERBOSE_RSYNC --safe-links --delete-delay --delay-updates --copy-l
 echo "Mark freshness as $(date +%s)"
 date +%s >"$STAGE/lastsync"
 
-echo "Finished staging Omarchy mirror in ${SECONDS}s"
+echo "Finished staging SigmaOS mirror in ${SECONDS}s"

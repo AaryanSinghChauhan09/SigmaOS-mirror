@@ -16,7 +16,7 @@ def rclone_env(root):
     # machine's own.
     config = Path(root) / "rclone.conf"
     config.touch()
-    return {**os.environ, "RCLONE_CONFIG": str(config), "RCLONE_CONFIG_OMARCHY_TYPE": "local"}
+    return {**os.environ, "RCLONE_CONFIG": str(config), "RCLONE_CONFIG_SIGMAOS_TYPE": "local"}
 
 
 # The real rclone over local directories standing in for the buckets, so the

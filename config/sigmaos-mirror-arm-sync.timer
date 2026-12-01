@@ -1,5 +1,5 @@
 [Unit]
-Description=Hourly Omarchy Arch Linux ARM Mirror Sync
+Description=Hourly SigmaOS Arch Linux ARM Mirror Sync
 
 [Timer]
 OnCalendar=hourly

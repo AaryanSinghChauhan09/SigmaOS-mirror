@@ -1,5 +1,5 @@
 [Unit]
-Description=Hourly Omarchy Mirror Sync
+Description=Hourly SigmaOS Mirror Sync
 
 [Timer]
 OnCalendar=hourly

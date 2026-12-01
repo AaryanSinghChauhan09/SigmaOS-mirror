@@ -23,7 +23,7 @@ jobs:
       matrix:
         host: [arm-mirror, arm-rc-mirror, arm-stable-mirror]
     steps:
-      - name: Use only ${{ matrix.host }}.omarchy.org
+      - name: Use only ${{ matrix.host }}.sigmaos.org
         run: |
           cat >/etc/pacman.conf <<'EOF'
           [options]
@@ -44,7 +44,7 @@ jobs:
           [aur]
           Include = /etc/pacman.d/mirrorlist
           EOF
-          echo 'Server = https://${{ matrix.host }}.omarchy.org/$arch/$repo' >/etc/pacman.d/mirrorlist
+          echo 'Server = https://${{ matrix.host }}.sigmaos.org/$arch/$repo' >/etc/pacman.d/mirrorlist
 
       - name: Trust the Arch Linux ARM build key
         run: |
@@ -59,7 +59,7 @@ jobs:
         run: |
           stale=0
           for repo in core extra alarm aur; do
-            stamp=$(curl -fsS "https://${{ matrix.host }}.omarchy.org/aarch64/$repo/lastsync")
+            stamp=$(curl -fsS "https://${{ matrix.host }}.sigmaos.org/aarch64/$repo/lastsync")
             age=$(( ($(date +%s) - stamp) / 60 ))
             echo "$repo: checked $age minutes ago"
             if [ "${{ matrix.host }}" = arm-mirror ] && [ "$age" -gt 180 ]; then
