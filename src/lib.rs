@@ -44,7 +44,7 @@ impl Mirror {
     }
 }
 
-#[derive(Debug, Clone, serde::Serialize, serde::Deserialize)]
+#[derive(Debug, Clone, Default, serde::Serialize, serde::Deserialize)]
 pub struct MirrorConfig {
     pub mirrors: BTreeMap<String, Mirror>,
 }
