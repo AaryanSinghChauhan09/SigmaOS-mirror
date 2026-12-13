@@ -1,18 +1,43 @@
 # SigmaOS-mirror
 
-SigmaOS -mirror component.
+SigmaOS-mirror is the SigmaOS component that measures package-mirror
+responsiveness and keeps pacman pointed at the best available mirror. It
+stores mirror metadata in `$XDG_STATE_HOME/sigmaos/mirror.json`, probes each
+enabled mirror concurrently (latency, and optionally download throughput),
+ranks candidates with a composite score that prefers HTTPS mirrors and the
+user's home country, fetches published mirrorlists on demand, and writes the
+ranked `/etc/pacman.d/sigmaos-mirrorlist` that the SigmaOS package tools
+include.
 
-## Overview
+## Quick start
 
-`SigmaOS-mirror` is a SigmaOS component repository. It follows the fleet-wide
-engineering principles: single responsibility, fail-fast errors, secure
-defaults, AAA-tested code, and SigmaOS identity only.
+```sh
+cargo build
+sigmaos-mirror fetch
+sigmaos-mirror probe --throughput
+sigmaos-mirror best
+sigmaos-mirror apply
+```
 
-## Component Contract
+State persists under `$XDG_STATE_HOME/sigmaos/` (`~/.local/state/sigmaos/` by
+default) and the pacman mirrorlist is written to
+`/etc/pacman.d/sigmaos-mirrorlist`; see
+[Architecture](Architecture.md) for the module map and file permissions.
 
-See `COMPONENT.toml` for the machine-readable contract (`provides`,
-`depends_on`, maturity). See `AGENTS.md` for agent/contributor rules.
+## Pages
+
+- [Architecture](Architecture.md) — module map, data flow, cross-component
+  dependency diagram, permissions, and state-file schema.
+- [Development](Development.md) — build and test instructions, contribution
+  workflow, and the AI-agent rules for future development.
+- [Probe-Algorithm](Probe-Algorithm.md) — probe flow, composite score formula,
+  and tie-break decision tree with a worked example.
+- [Mirrorlist-Format](Mirrorlist-Format.md) — mirrorlist line format, fetch
+  protocol, and an example file.
+- [Changelog](Changelog.md) — copy of the repository `CHANGELOG.md`.
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry
+- [SigmaOS-repo](https://github.com/AaryanSinghChauhan09/SigmaOS-repo) — consumes the generated mirrorlist.
+- [SigmaOS-update-system](https://github.com/AaryanSinghChauhan09/SigmaOS-update-system) — probes and applies mirrors before updating.
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry.

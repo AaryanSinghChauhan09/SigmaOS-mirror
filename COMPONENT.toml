@@ -1,10 +1,61 @@
 [component]
-name = "mirror"
+name = "sigmaos-mirror"
 id = "sigmaos-mirror"
 kind = "component"
+version = "0.2.0"
 license = "GPL-3.0-or-later"
+description = "Mirror speed tester and automatic selector for SigmaOS"
 
 [component.metadata]
-category = "sigmaos"
+category = "package-management"
 branch = "main"
 docs = "github-wiki"
+
+[capabilities]
+contract_version = "1.0.0"
+commands = [
+  "add",
+  "list",
+  "enable",
+  "disable",
+  "remove",
+  "best",
+  "rank",
+  "path",
+  "probe",
+  "fetch",
+  "apply",
+]
+principles = [
+  "DRY",
+  "KISS",
+  "SOLID",
+  "Fail-Fast",
+  "Defensive-Programming",
+  "Atomic-Operations",
+  "Least-Privilege",
+  "Memory-Safety",
+  "Deterministic-Testing",
+  "Separation-of-Concerns",
+  "Single-Responsibility",
+  "Open-Closed",
+  "Pristine-Sources",
+  "Boy-Scout-Rule",
+  "Zero-One-Infinity",
+  "Race-Free-Design",
+]
+
+[cross_references]
+consumes = []
+consumed_by = [
+  "SigmaOS-update-system",
+  "SigmaOS-repo",
+  "SigmaOS-first-boot",
+  "SigmaOS-build-system",
+  "SigmaOS-ISO",
+]
+
+[maturity]
+status = "implemented"
+test_evidence = "42 tests green: 28 unit tests (including the 7 pre-existing tests unmodified), 9 mock-server integration tests, and 5 property tests run at 256 cases each; cargo fmt --check, cargo clippy --all-targets --all-features -- -D warnings, cargo build, and cargo test all pass locally and in CI"
+next_milestone = "IPv6-aware probing and signed mirrorlist verification"

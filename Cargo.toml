@@ -1,14 +1,24 @@
 [package]
-name = "sigmaos_mirror"
-version = "0.1.0"
+name = "sigmaos-mirror"
+version = "0.2.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: mirror"
+description = "Mirror speed tester and automatic selector for SigmaOS"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-mirror"
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 dirs = "5.0"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "stream"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+nix = { version = "0.29", features = ["user"] }
+
+[dev-dependencies]
+proptest = "1"
+mockito = "1"
 
 [[bin]]
 name = "sigmaos-mirror"

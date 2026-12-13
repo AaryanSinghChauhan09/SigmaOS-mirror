@@ -1,14 +1,17 @@
 # AGENTS.md — SigmaOS-mirror
-
 ## Build & Test
-
 ```sh
 cargo build
 cargo test
+cargo clippy --all-targets --all-features -- -D warnings
+cargo fmt --check
 ```
-
+Integration tests use a loopback mock HTTP server only. Set `SIGMAOS_LOG` to
+`error` to suppress log noise.
 ## Rules
-
-- No unsafe code.
-- No hardcoded secrets.
-- GPL-3.0-or-later.
+- No unsafe code (`#![forbid(unsafe_code)]` at crate roots).
+- No hardcoded secrets; no panics on user-supplied input.
+- Atomic writes only for state (`0600`) and pacman output (`0644`).
+- SigmaOS identity only in user-facing output.
+- Keep `CHANGELOG.md`, `wiki/`, `README.md`, and `COMPONENT.toml` in sync.
+- GPL-3.0-or-later; single rolling `main` branch, no release tags.
