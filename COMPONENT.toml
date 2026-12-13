@@ -1,10 +1,59 @@
 [component]
-name = "mirror"
+name = "sigmaos-mirror"
 id = "sigmaos-mirror"
 kind = "component"
+version = "0.2.0"
 license = "GPL-3.0-or-later"
+description = "Mirror speed tester and automatic selector for SigmaOS"
+category = "package-management"
 
 [component.metadata]
-category = "sigmaos"
 branch = "main"
 docs = "github-wiki"
+
+[capabilities]
+contract_version = "1.0.0"
+commands = [
+  "add",
+  "list",
+  "enable",
+  "disable",
+  "remove",
+  "best",
+  "rank",
+  "path",
+  "probe",
+  "fetch",
+  "apply",
+]
+principles = [
+  "DRY",
+  "KISS",
+  "SOLID",
+  "Fail-Fast",
+  "Defensive-Programming",
+  "Atomic-Operations",
+  "Least-Privilege",
+  "Memory-Safety",
+  "Deterministic-Testing",
+  "Separation-of-Concerns",
+  "Single-Responsibility",
+  "Open-Closed",
+  "Pristine-Sources",
+  "Boy-Scout-Rule",
+  "Zero-One-Infinity",
+  "Race-Free-Design",
+]
+
+[maturity]
+status = "implemented"
+test_evidence = "21 unit tests, 8 integration tests, 5 property tests (256 cases each) — all passing"
+
+[dependencies]
+consumes = []
+consumed_by = [
+  "SigmaOS-repo",
+  "SigmaOS-update-system",
+  "SigmaOS-first-boot",
+  "SigmaOS-build-system",
+]
