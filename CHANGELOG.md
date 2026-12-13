@@ -31,7 +31,8 @@ date. This project adheres to
 - Exit-code contract: operational failures exit 1 with a
   `sigmaos-mirror: `-prefixed message, usage errors exit 2 with the usage
   summary; no panics on user-supplied input.
-- CLI `add --country/--enabled` flags with `"XX"` country default, and `list`
+- CLI `add --country/--enabled` flags with a locale-derived country default
+  (`geo::home_country()`, `"XX"` when the locale carries no territory), and `list`
   output that appends `[probed <timestamp>, score <value>]` when probe data
   exists.
 - Mock-HTTP integration tests (probe latency, throughput, unreachable

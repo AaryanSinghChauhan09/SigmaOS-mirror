@@ -198,7 +198,7 @@ fn cmd_add(tokens: &[String]) -> ExitCode {
     let mut country = positionals
         .get(2)
         .cloned()
-        .unwrap_or_else(|| "XX".to_string());
+        .unwrap_or_else(geo::home_country);
     let mut enabled = positionals.get(3).map(|v| v == "true").unwrap_or(true);
     if let Some(flag_country) = option(&options, "country") {
         country = flag_country.to_string();

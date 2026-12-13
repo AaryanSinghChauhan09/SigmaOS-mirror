@@ -213,19 +213,20 @@ fn binary_path() -> PathBuf {
 }
 
 #[test]
-fn cli_add_defaults_country_to_xx_and_writes_state_atomically() {
+fn cli_add_defaults_country_to_locale_territory_and_writes_state_atomically() {
     let state_path = temp_path("cli-state.json");
     std::fs::remove_file(&state_path).ok();
     let binary = binary_path();
     let status = Command::new(binary)
         .args(["add", "cli-m", "https://cli.example.com/"])
+        .env("LANG", "de_DE.UTF-8")
         .env("SIGMAOS_MIRROR_STATE", &state_path)
         .output()
         .expect("binary runs");
     assert!(status.status.success());
     let cfg = state::load_at(&state_path);
     let mirror = &cfg.mirrors["cli-m"];
-    assert_eq!(mirror.country, "XX");
+    assert_eq!(mirror.country, "DE");
     assert!(mirror.enabled);
     let mode = std::fs::metadata(&state_path).unwrap().permissions().mode();
     assert_eq!(mode & 0o777, 0o600);

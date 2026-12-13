@@ -30,7 +30,7 @@ network. CI runs the same gate set plus a `cargo audit` security job.
 
 | Command | Description |
 |---|---|
-| `add <id> <url> [country] [enabled]` | Add a mirror; `--country <CC>` and `--enabled <true\|false>` override the positionals. Country defaults to `XX`. |
+| `add <id> <url> [country] [enabled]` | Add a mirror; `--country <CC>` and `--enabled <true\|false>` override the positionals. Country defaults to the locale-derived territory (`geo::home_country()`, `XX` when the locale carries none). |
 | `list` | Print every mirror with country, enabled state, and — when probed — `[probed <ISO-8601>, score <value>]`. |
 | `enable <id>` / `disable <id>` | Flip a mirror's enabled flag. |
 | `remove <id>` | Drop a mirror from the state file. |
