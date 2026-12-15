@@ -115,6 +115,4 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Audit dependencies
-        uses: rustsec/audit-check@2bd1ad0d0f8556e2b284e65b63a5268b63c5d9cf # v2
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+        run: cargo install cargo-audit --locked && cargo audit
