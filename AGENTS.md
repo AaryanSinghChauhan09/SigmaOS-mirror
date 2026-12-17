@@ -15,3 +15,7 @@ Integration tests use a loopback mock HTTP server only. Set `SIGMAOS_LOG` to
 - SigmaOS identity only in user-facing output.
 - Keep `CHANGELOG.md`, `wiki/`, `README.md`, and `COMPONENT.toml` in sync.
 - GPL-3.0-or-later; single rolling `main` branch, no release tags.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-mirror-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
