@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mirror-maintenance
-description: Maintain SigmaOS-mirror (package-management): Mirror speed tester and automatic selector for SigmaOS
+description: "Maintain SigmaOS-mirror (package-management): Mirror speed tester and automatic selector for SigmaOS"
 ---
 
 # SigmaOS-mirror Maintenance & Parity Skill
