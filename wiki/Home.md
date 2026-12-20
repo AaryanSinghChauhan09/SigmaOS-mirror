@@ -1,6 +1,6 @@
 # SigmaOS-mirror
 
-SigmaOS-mirror is the SigmaOS component that measures package-mirror
+Mirror speed tester and automatic selector for SigmaOS. The component keeps.
 responsiveness and keeps pacman pointed at the best available mirror. It
 stores mirror metadata in `$XDG_STATE_HOME/sigmaos/mirror.json`, probes each
 enabled mirror concurrently (latency, and optionally download throughput),
