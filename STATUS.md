@@ -57,6 +57,15 @@ Architectural and reliability patterns inspired by mature open-source components
 
 - [ ] Maintain `cargo test` / CI green status and keep `COMPONENT.toml` & `wiki/` synced with fleet changes.
 
+### 4.1a Debian-Edition Readiness
+
+- [ ] On Debian targets mirror selection must read deb822 `.sources` /
+      `deb.debian.org` + `security.debian.org` + `trixie-sigmaos` overlay
+      (`SIGMAOS_DEB_REPO_URL`); snapshot pinning via `snapshot.debian.org`
+      when `SIGMAOS_DEBIAN_SNAPSHOT` is set.
+- [ ] Never emit pacman-only logic on the Debian path; keep backend
+      selection explicit per track.
+
 ### 4.2 Architecture & Feature Roadmap (Developer Tools, CLI, VCS, Testing & Documentation)
 
 1. Standardize `--json` + human CLI output, deterministic exit codes, and streaming zero-alloc I/O (ripgrep/git-cliff pattern).
