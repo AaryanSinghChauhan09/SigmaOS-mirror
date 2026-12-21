@@ -2,7 +2,12 @@
 
 ## Reporting Vulnerabilities
 
-Please report security vulnerabilities to the SigmaOS security team.
+Please report security vulnerabilities privately:
+
+- GitHub Security Advisory on this repository (preferred), or
+- Email: aaryan.singh.chauhan.09@gmail.com (subject: `SECURITY ISSUE`)
+
+Do not open public issues for security reports.
 
 ## Supported Versions
 
