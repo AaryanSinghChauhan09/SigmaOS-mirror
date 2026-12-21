@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 9 source file(s), ~1953 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs(wiki): replace templated Home.md descriptions with real component descriptions (2026-12-20)
-- **Working tree:** clean
+- **Last commit:** docs(status): add generated What's-next block (maturity + milestone) (2026-12-21)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -22,6 +22,15 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
 - **Depends on:** —
+
+## What's next
+
+- **Declared maturity:** `implemented`
+- **Next milestone:** IPv6-aware probing and signed mirrorlist verification
+- **Test evidence:** 42 tests green: 28 unit tests (including the 7 pre-existing tests unmodified), 9 mock-server integration tests, and 5 property tests run at 256 cases each; cargo fmt --check, cargo clippy --all-targets --all-features -- -D warnings, cargo build, and cargo test all pass locally and in CI
+- Declared next milestone: IPv6-aware probing and signed mirrorlist verification
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
 

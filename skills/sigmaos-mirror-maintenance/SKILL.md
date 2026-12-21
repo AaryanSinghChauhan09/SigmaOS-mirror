@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-mirror` code, tests, manifests, or do
 | **Category** | package-management |
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Not declared in COMPONENT.toml |
 | **Provides** | None declared |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** implemented
+- **Test Evidence:** 42 tests green (28 unit incl. the 7 pre-existing unmodified, 9 integration, 5 property tests at 256 cases); fmt/clippy/build/test gates pass
+- **Next Milestone:** IPv6-aware probing and signed mirrorlist verification
+- **CI Workflows:** arm-mirror-check.yml, arm-staging.yml, ci.yml
+- **Git State:** `main` @ a0f7dee; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
