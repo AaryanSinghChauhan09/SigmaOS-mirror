@@ -116,3 +116,9 @@ See `CONTRIBUTING.md` for the workflow, `SECURITY.md` for reporting
 vulnerabilities, and `LICENSE` (GPL-3.0-or-later) for licensing terms.
 Component documentation lives in the repository wiki; see
 [Home](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror/wiki/Home).
+
+## See Also
+
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
+- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
