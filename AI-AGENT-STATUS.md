@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-mirror
 - **Description:** Mirror speed tester and automatic selector for SigmaOS
-- **Implementation:** Rust crate — 7 source file(s), ~1523 LOC
+- **Implementation:** Rust — 9 source file(s), ~1953 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
 - **Last commit:** docs(wiki): replace templated Home.md descriptions with real component descriptions (2026-12-20)
