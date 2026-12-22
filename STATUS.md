@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Mirror speed tester & automatic selector
+- **Description:** Mirror speed tester and automatic selector for SigmaOS
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `sigmaos-mirror` · Version `0.2.0` · Kind `component` · Category `package-management`
 - **Declared Maturity:** `implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
