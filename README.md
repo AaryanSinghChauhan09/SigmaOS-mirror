@@ -97,12 +97,12 @@ reported as warnings and skipped. Details live in
 - [SigmaOS-repo](https://github.com/AaryanSinghChauhan09/SigmaOS-repo) reads
   the generated `/etc/pacman.d/sigmaos-mirrorlist` through its pacman
   include directive.
-- [SigmaOS-update-system](https://github.com/AaryanSinghChauhan09/SigmaOS-update-system)
+- [SigmaOS-update-system](https://github.com/AaryanSinghChauhan09/SigmaOS-update-system) — SigmaOS rolling release update system — channel/pocket-based update manager
   runs `sigmaos-mirror probe` and `sigmaos-mirror apply` before updating.
-- [SigmaOS-first-boot](https://github.com/AaryanSinghChauhan09/SigmaOS-first-boot)
+- [SigmaOS-first-boot](https://github.com/AaryanSinghChauhan09/SigmaOS-first-boot) — Post-install first-boot wizard for SigmaOS
   runs `sigmaos-mirror fetch` and `sigmaos-mirror probe` on the first boot of
   a SigmaOS image.
-- [SigmaOS-build-system](https://github.com/AaryanSinghChauhan09/SigmaOS-build-system)
+- [SigmaOS-build-system](https://github.com/AaryanSinghChauhan09/SigmaOS-build-system) — SigmaOS package build system — build orchestration and packaging pipeline
   and [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) read
   this repository's `COMPONENT.toml` dependency graph and bake the mirror
   selector into images.
