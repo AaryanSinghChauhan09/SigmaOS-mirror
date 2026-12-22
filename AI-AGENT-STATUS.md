@@ -12,7 +12,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
 - **Last commit:** docs: fix See Also links to match link targets and add descriptions (2026-12-22)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -21,7 +21,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
-- **Depends on:** —
+- **Depends on:** SigmaOS-system
 
 ## What's next
 

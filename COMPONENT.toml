@@ -55,6 +55,10 @@ consumed_by = [
   "SigmaOS-ISO",
 ]
 
+[contract]
+provides = []
+depends_on = ["SigmaOS-system"]
+
 [maturity]
 status = "implemented"
 test_evidence = "42 tests green: 28 unit tests (including the 7 pre-existing tests unmodified), 9 mock-server integration tests, and 5 property tests run at 256 cases each; cargo fmt --check, cargo clippy --all-targets --all-features -- -D warnings, cargo build, and cargo test all pass locally and in CI"
