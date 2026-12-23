@@ -1,5 +1,5 @@
 [component]
-name = "sigmaos-mirror"
+name = "SigmaOS-mirror"
 id = "sigmaos-mirror"
 kind = "component"
 version = "0.2.0"
