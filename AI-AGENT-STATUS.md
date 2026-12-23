@@ -9,10 +9,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-mirror
 - **Description:** Mirror speed tester and automatic selector for SigmaOS
 - **Implementation:** Rust — 9 source file(s), ~1953 LOC + 1 shell script(s), ~79 LOC
-- **Language:** rust · **Maturity:** implemented
+- **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
 - **Last commit:** docs: sync component contract and agent status (2026-12-22)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -25,7 +25,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `implemented`
+- **Declared maturity:** `Implemented`
 - **Next milestone:** IPv6-aware probing and signed mirrorlist verification
 - **Test evidence:** 42 tests green: 28 unit tests (including the 7 pre-existing tests unmodified), 9 mock-server integration tests, and 5 property tests run at 256 cases each; cargo fmt --check, cargo clippy --all-targets --all-features -- -D warnings, cargo build, and cargo test all pass locally and in CI
 - Declared next milestone: IPv6-aware probing and signed mirrorlist verification
