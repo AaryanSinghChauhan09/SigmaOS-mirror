@@ -3,6 +3,7 @@ name = "SigmaOS-mirror"
 id = "sigmaos-mirror"
 kind = "component"
 version = "0.2.0"
+language = "rust"
 license = "GPL-3.0-or-later"
 description = "Mirror speed tester and automatic selector for SigmaOS"
 
