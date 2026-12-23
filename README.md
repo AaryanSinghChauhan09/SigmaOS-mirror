@@ -128,3 +128,7 @@ Component documentation lives in the repository wiki; see
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
 - [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+
+## Depends on
+
+- [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system) — Base system orchestration, process supervision, and resource management
