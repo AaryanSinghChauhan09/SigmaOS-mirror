@@ -9,8 +9,8 @@ Apply this skill when aligning `SigmaOS-mirror` (`Package Management & Distro Pa
 
 ## 1. Domain Parity Benchmarks (Internal Reference Only)
 
-- **Debian Benchmark:** Debian `trixie` `dpkg`, `apt` 3.0 EDSP, `deb822` `.sources` with `signed-by=`, `sbuild`, `lintian`, and `SOURCE_DATE_EPOCH`
-- **Linux Mint Benchmark:** Linux Mint `mintupdate` safety levels, `apt-mint` policy pinning, and `mintinstall` curated catalog UX
+- **Debian Benchmark:** Debian `trixie` `dpkg`, `apt` 3.0 EDSP, `deb822` `.sources` with `signed-by=`, `sbuild`, `piuparts`, `autopkgtest`, and `SOURCE_DATE_EPOCH`
+- **Linux Mint Benchmark:** Arch `pacman`/`libalpm`, Mint `mintupdate`/`apt-mint`, Fedora `dnf5`/`rpm-ostree`, Gentoo `portage`/`USE` flags, and CachyOS `x86-64-v3` repo tuning
 - **Contract:** `provides`: none · `depends_on`: `SigmaOS-system`
 
 ## 2. Packaging, FHS & Identity Rules
